@@ -1,17 +1,17 @@
 Following the lead of other categories, several confectionery manufacturers are incorporating fruit juice into their products, a trend most buyers polled by Supermarket News see as a positive vendor reaction to increased health-consciousness in consumers.Fruit juice in candy is nothing new. Brock, Chattanooga, Tenn., a maker of peg candies, has used natural flavoring as part of its products' formulas for more than 60 years.
 
->> **[juicerszones.com](http://juicerszones.com)**
+ **[juicerszones.com](http://juicerszones.com)**
  In the last few years, however, the rapid expansion of a whole new category of wholesome snacks made with dried fruit, snacks like Lipton's Fun Fruits and General Mills' Berry Bears, and the success of many new fruit juice-based soft drinks, has inspired an increased use of fruit juice among candy makers, retailers said.
 
 These items tend not to be merchandised in any segregated fruit juice section, but in-line with their parent brand on candy gondolas and at check-out counters. In December, 1986, M&M/Mars announced the addition of fruit juice to a new line of its Starburst Fruit Chews, according to Marketing Intelligence Service, Naples, N.Y., a firm that tracks new product introductions. And last spring, Leaf began advertising that cherry juice had been added to its Switzer Cherry Stix.
 Perhaps the most heavily publicized instance -- and therefore the one most familiar to buyers -- was the recent introduction of Fruit Juicers as Planters' new addition to its Life Savers candy line. 
 
->> **[best masticating juicer by medium](https://medium.com/@bestmasticatingjuicer/how-to-choose-a-best-masticating-juicer-2401a47a8d55)**
+**[best masticating juicer by medium](https://medium.com/@bestmasticatingjuicer/how-to-choose-a-best-masticating-juicer-2401a47a8d55)**
 Fruit Juicers is promoted as offering 10% fruit juice in its ingredients, a major change for a brand that has stayed virtually the same for 76 years.
 The product looks like the traditional Life Savers, and is merchandised with them, usually in single packs at checkout counters, retailers said. The flavor varieties in the new line are citrus fruits, fruit punch, mixed berries and strawberry. Although the fruit juice gets the most attention, ingredients also include the familiar standbys: refined sugar, artificial colors and flavors.
 
 Despite this, according to retailers, the new line has succeeded in being perceived as a healthy alternative, and it's the perception that counts. "People are looking at Fruit Juicers as a healthier product. They think they're doing something better for themselves by buying it," said Sheila Beckman, Nob Hill General Stores, Gilroy, Calif.
->> **[masticating juicer by google site](https://sites.google.com/site/bestmasticatingjuicerszones)**
+ **[masticating juicer by google site](https://sites.google.com/site/bestmasticatingjuicerszones)**
 "The public is becoming more health-conscious, even when it comes to candy," said Ed McMillan, vice president, public relations, White Stores, Knoxville, Tenn. "Products like Fruit Juicers appeal to that health-consciousness." "Fruit Juicers have appealed to a growing number of label-reading customers," said Jerry Waggener, buyer, Fred Meyer, Inc., Portland, Ore. "Also, I think customers enjoy the fruit flavor."
 
 "Sales for Fruit Juicers are going very well for a new product," said Joe Giois, candy buyer, Schwegmann Giant Super Markets, New Orleans "We've carried the product approximately five or six months, and I think it has a very good future." "The movement in Fruit Juicers is up 5% since its introduction," said Tim Watson, buyer, Piggly Wiggly Southern division, Vidalia, Ga. "I think this, in part, is due to all the media support in newspaper ads and Saturday morning television commercials. The fact that it is promoted as a healthier alternative to other candies may also be a factor. "Maybe it's not really healthier," he continued, "but it's also not just pure sugar.
