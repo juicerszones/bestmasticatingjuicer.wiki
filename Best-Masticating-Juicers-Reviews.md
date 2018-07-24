@@ -22,7 +22,7 @@ However, she added, "they're kind of just in the middle of the pack. They'll nev
 ![Hurom Slow Masticating Juicer-juicerzone](http://juicerszones.com/wp-content/uploads/2018/05/Hurom-Slow-Masticating-Juicer-juicerzone.jpg)
 On the other hand, Jerry Holway, grocery buyer and merchandiser, National Tea Co., St. Louis, said that instore promotions succeeded in tripling the company's sales of the Fruit Juicers line. "We have off-invoice allowances, we offer stores a chance at penny profit and we use point-of-purchase material," he said. "It's a marketing strategy -- if you get a kid's attention at the checkout, the mother will usually buy what he wants."
 Not everyone gave Fruit Juicers rave reviews. "Fruit Juicers is not the hit it was expected to be," said Joe Sulis, buyer, Bonnie BeLo Markets, Norfolk, Va. "Eventually, sales might kick in, but as of yet, they have not." A buyer for a chain in the Midwest reported Fruit Juicer sales are sluggish. "In fact, lack of space prevents us from carrying it in all our stores." Joe Sinkula, buyer, Harris Teeter, Charlotte, N.C., was also wary. "If you look at the soft drink category, fruit juice was big at first, but now everybody's backing away from it."
-
+[http://www.cross.tv/blog/111615](http://www.cross.tv/blog/111615)
 Meanwhile, a number of buyers said they anticipate an abundance of new fruit juice offerings to eventually be forthcoming from other candy manufacturers.
 
 "With the Fruit Juicers line selling well, I'm sure we'll soon be seeing more fruit juice candy products," said Charles Sparks, candy buyer, Laurel Grocery, East Bernstadt, Ky. "I definitely see more competition coming out of this," said Watson of Piggly Wiggly.
