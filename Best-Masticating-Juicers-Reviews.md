@@ -6,7 +6,7 @@ Following the lead of other categories, several confectionery manufacturers are 
 These items tend not to be merchandised in any segregated fruit juice section, but in-line with their parent brand on candy gondolas and at check-out counters. In December, 1986, M&M/Mars announced the addition of fruit juice to a new line of its Starburst Fruit Chews, according to Marketing Intelligence Service, Naples, N.Y., a firm that tracks new product introductions. And last spring, Leaf began advertising that cherry juice had been added to its Switzer Cherry Stix.
 Perhaps the most heavily publicized instance -- and therefore the one most familiar to buyers -- was the recent introduction of Fruit Juicers as Planters' new addition to its Life Savers candy line. 
 
-**[http://www.cross.tv/blog/111615](http://www.cross.tv/blog/111615)**
+
 Fruit Juicers is promoted as offering 10% fruit juice in its ingredients, a major change for a brand that has stayed virtually the same for 76 years.
 The product looks like the traditional Life Savers, and is merchandised with them, usually in single packs at checkout counters, retailers said. The flavor varieties in the new line are citrus fruits, fruit punch, mixed berries and strawberry. Although the fruit juice gets the most attention, ingredients also include the familiar standbys: refined sugar, artificial colors and flavors.
 
