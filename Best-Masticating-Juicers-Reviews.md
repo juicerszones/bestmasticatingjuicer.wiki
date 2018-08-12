@@ -1,14 +1,13 @@
 How To Choose A Best Masticating Juicer?
 But First, Why Do You Care About Juicing?
 
-[TOP 8 BEST BUY MASTICATING JUICER FOR BEGINNERS REVIEWS UNDER $100 $200 $300](http://juicerszones.com/)
+[TOP 8 BEST BUY MASTICATING JUICER FOR BEGINNERS REVIEWS UNDER $100 $200 $300](http://juicerszones.com)
 With fast foods and soft drinks, you are more likely getting obesity. You need something to take you back to the balance point.
 Dietary Guidelines for Americans 2015-2020, a normal person needs 4,5 cups of veggie intake per day (at the 2000-calorie level).
 Juicing turn eating to drinking.
 Hydrates your body.
 It supplies the nutrients at a high level. With all these vitamins, minerals, antioxidants and fiber, your body will become healthy and more resilient against disease.
 If you don’t put any type of fruits or vegetables in your diet, your body will suffer the consequences.
-
 And why is the Masticating?
 	It squeezes the juice out of fruits or vegetables using low rpm (Revolutions per minute) method - under 100 rpm. That keeps your juice less air, preventing oxidation thus allowing it to store longer.
 	Less noise.
@@ -50,7 +49,7 @@ If you’re juicing a lot of greens, you can save a lot of time because you don�
 	Mincing attachment is the reason for the Juicer and Mincer. With an easy step, replace the top of the machine with the mincing attachment to mince a variety of ingredient for your favorite recipes like sorbets, sauces...
 	Powerful and efficient 200WATT motor - 3 stage reduction gears produce torque 2-3 times greater than other vertical masticating juicers so there is less jamming and more juicing.
 10-year limited warranty.
-
+![juicerszones-masticating](http://juicerszones.com/wp-content/uploads/2018/05/baner-web-juice-zone.jpg)
 3. Hurom H-AA Slow Juicer
 	16 inches tall, 8.8 inches wide, 7.1 inches long and about 10.6 pounds.
 	The 43 revolutions per minute ensure your juice retains all of its natural nutrients.
@@ -63,7 +62,7 @@ Larger feed chute (compared to a horizontal juicer) requires less pre-cutting.
 	No sharp edges in the juicer and all the parts are made 100% BPA-free.
 Worth the pay.
 
-[top masticating juicer](http://www.cross.tv/blog/111615)
+[Top masticating juicer](http://www.cross.tv/blog/111615)
 4. SKG Wide Chute Anti-Oxidation Slow Masticating Juicer
 	22  inches tall, 10.3 inches wide, 13.8 inches long and about 19.4 pounds.
 	This slow-speed vertical juicer works at 60 RPM to crush fruits and vegetables completely. 
