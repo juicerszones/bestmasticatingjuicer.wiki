@@ -36,8 +36,8 @@ For normal, you have a 2-year warranty and it depends on the juicer’s price.
 Some suggestions for your choice :
 1. Omega J8006 Nutrition Center Juicer
 Omega is the bestseller for the slow juicer on Amazon with 4.4/5 star rating and 3.507 customer reviews.
-14.5 inches tall
- 6.5 inches wide
+14.5 inches tall,
+ 6.5 inches wide,
 15.5 inches long and about 18 pounds.
 
 The Omega J8006 turns at only 80 RPMs, slows down the process of extraction to pull every last drop of liquid into some foods. The perfect juicer for leafy greens.
@@ -50,8 +50,8 @@ But it has a small chute (1.5 x 1.5 inches).
 If you’re juicing a lot of greens, you can save a lot of time because you don’t need to chop them.
 
 2. Tribes Slowstar Vertical Slow Juicer and Mincer
-19.5 inches tall
-8 inches wide
+19.5 inches tall,
+8 inches wide,
 10.8 inches long and about 18 pounds.
 47 RPM (Slow RPM to preserve nutrients and make it quiet).
 
@@ -63,8 +63,8 @@ Powerful and efficient 200WATT motor - 3 stage reduction gears produce torque 2-
 ![juicerszones-masticating](http://juicerszones.com/wp-content/uploads/2018/05/baner-web-juice-zone.jpg)
 
 3. Hurom H-AA Slow Juicer
-16 inches tall
-8.8 inches wide
+16 inches tall,
+8.8 inches wide,
 7.1 inches long and about 10.6 pounds.
 The 43 revolutions per minute ensure your juice retains all of its natural nutrients.
 
@@ -80,8 +80,8 @@ Worth the pay.
 [Top masticating juicer](http://www.cross.tv/blog/111615)
 
 4. SKG Wide Chute Anti-Oxidation Slow Masticating Juicer
-22  inches tall
-10.3 inches wide
+22  inches tall,
+10.3 inches wide,
 13.8 inches long and about 19.4 pounds.
 This slow-speed vertical juicer works at 60 RPM to crush fruits and vegetables completely. 
 240W AC motor creates a good amount of torque.
@@ -91,9 +91,9 @@ The overload protection system may shut off the juicer due to motor overheating,
 
 5. Argus Le Slow Masticating Juicer
 Perfect for the low budget (under $100) 
-3.1/5 stars rating on Amazon.
-18  inches tall
-5.5 inches wide
+3.1/5 stars rating on Amazon,
+18  inches tall,
+5.5 inches wide,
 7.4 inches long and about 7.2 pounds.
 
 The wide chute (3 inches) allows for you to place whole fruits and veggies there and it will cut it for you.
