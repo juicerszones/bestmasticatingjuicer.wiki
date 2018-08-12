@@ -65,7 +65,7 @@ The capacity of the chamber is 500 milliliters.
 The fine strainer -  made of highly durable stainless steel and PEI plastic - can withstand the high pressures produced by the auger.
 Can easily process fruits, vegetables, leafy greens, wheatgrass, nuts, and soy to make a variety of juices, milk, sauces, marinades, even baby food.
 Larger feed chute (compared to a horizontal juicer) requires less pre-cutting.
-	No sharp edges in the juicer and all the parts are made 100% BPA-free.
+No sharp edges in the juicer and all the parts are made 100% BPA-free.
 Worth the pay.
 
 [Top masticating juicer](http://www.cross.tv/blog/111615)
